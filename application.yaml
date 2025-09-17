@@ -1,3 +1,2 @@
-    yaml
-  common:
-    message: "Hello from Spring Cloud Config Server"
+common:
+  message: "Hello from Spring Cloud Config Server"
